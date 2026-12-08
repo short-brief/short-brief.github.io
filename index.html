@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Joke Is About Your Nose</title>
+<meta name="description" content="A short brief on nose-shape teasing: why it lands so hard, what the research shows about appearance comments, and how to answer without turning it into a fight.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When the Joke Is About Your Nose">
+<meta property="og:description" content="Why a single remark about the middle of your face can outlast the room it was said in, and what the research actually shows.">
+<meta property="og:image" content="https://short-brief.netlify.app/photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --ink:#191512;
+    --muted:#6d635a;
+    --rule:#e7ded4;
+    --bg:#fdfbf8;
+    --wash:#f6f0e9;
+    --accent:#8d3b2c;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:400 19px/1.66 ui-serif,Georgia,"Iowan Old Style","Palatino Linotype",serif;
+    text-rendering:optimizeLegibility;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:724px;margin:0 auto;padding:0 26px 104px}
+
+  .masthead{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    padding:26px 0 18px;border-bottom:1px solid var(--rule);
+    font:500 11px/1.2 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  }
+  .masthead span:last-child{letter-spacing:.06em;text-transform:none;font-size:12px}
+
+  header.lede{padding:56px 0 0}
+  .kicker{
+    margin:0 0 18px;color:var(--accent);
+    font:600 11px/1.2 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.18em;text-transform:uppercase;
+  }
+  h1{
+    margin:0 0 20px;font-weight:400;
+    font-size:clamp(2.05rem,5.2vw,3.05rem);
+    line-height:1.1;letter-spacing:-.015em;text-wrap:balance;
+  }
+  .dek{margin:0 0 26px;font-size:1.16rem;line-height:1.55;color:#3b342d;text-wrap:pretty}
+  .byline{
+    margin:0;padding-top:20px;border-top:1px solid var(--rule);
+    font:400 12.5px/1.4 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--muted);letter-spacing:.02em;
+  }
+
+  figure{margin:38px 0 8px}
+  figure img{
+    display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;
+    border-radius:6px;border:1px solid var(--rule);background:var(--wash);
+  }
+  figcaption{
+    margin-top:12px;font:400 12.5px/1.5 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--muted);
+  }
+
+  section{margin-top:52px}
+  h2{
+    margin:0 0 18px;
+    font:600 12px/1.3 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.15em;text-transform:uppercase;color:var(--accent);
+  }
+  h3{
+    margin:30px 0 12px;
+    font:600 15px/1.4 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.01em;color:#2a241f;
+  }
+  p{margin:0 0 18px;text-wrap:pretty}
+  p:last-child{margin-bottom:0}
+  strong{font-weight:600}
+
+  .facts{
+    display:grid;grid-template-columns:1fr 1fr;gap:1px;
+    margin:26px 0;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden;
+  }
+  .fact{background:var(--bg);padding:18px 20px}
+  .fact .label{
+    display:block;margin-bottom:6px;
+    font:500 11px/1.3 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  }
+  .fact .value{display:block;font-size:1.02rem;line-height:1.4}
+  .facts.three{grid-template-columns:repeat(3,1fr)}
+
+  .callout{
+    margin:28px 0;padding:20px 22px;background:var(--wash);
+    border-left:3px solid var(--accent);border-radius:0 6px 6px 0;
+  }
+  .callout .title{
+    display:block;margin-bottom:8px;
+    font:600 12px/1.3 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.06em;color:var(--accent);
+  }
+  .callout p{margin:0;font-size:1rem;line-height:1.6}
+
+  ul.plain{margin:0 0 18px;padding:0;list-style:none}
+  ul.plain li{position:relative;padding-left:22px;margin-bottom:12px}
+  ul.plain li::before{
+    content:"";position:absolute;left:2px;top:.68em;
+    width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.75;
+  }
+
+  ol.replies{margin:0;padding:0;list-style:none;counter-reset:r}
+  ol.replies li{
+    counter-increment:r;position:relative;padding-left:44px;margin-bottom:16px;
+  }
+  ol.replies li::before{
+    content:counter(r,decimal-leading-zero);position:absolute;left:0;top:.16em;
+    font:600 13px/1.4 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--accent);letter-spacing:.04em;
+  }
+
+  .sources{margin:0;padding:0;list-style:none}
+  .sources li{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--rule);font-size:.96rem;line-height:1.5}
+  .sources li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+  .sources a{color:var(--ink);text-decoration:none;border-bottom:1px solid #cbb9a8}
+  .sources a:hover{border-bottom-color:var(--accent);color:var(--accent)}
+  .sources .domain{
+    display:block;margin-top:3px;
+    font:400 11.5px/1.4 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--muted);letter-spacing:.02em;
+  }
+
+  footer{
+    margin-top:64px;padding-top:22px;border-top:1px solid var(--rule);
+    font:400 12.5px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--muted);
+  }
+  footer p{margin:0 0 8px}
+  footer p:last-child{margin:0}
+
+  .donate{margin-top:28px;border:1px solid var(--rule);border-radius:8px;background:#fff;padding:22px 24px}
+  .donate-top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .donate-name{display:block;font-size:1.12rem;line-height:1.3}
+  .donate-label{
+    display:block;margin-bottom:4px;
+    font:500 11px/1.3 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  }
+  .donate-btn{
+    appearance:none;border:0;border-radius:999px;cursor:pointer;
+    padding:12px 26px;background:var(--accent);color:#fff;
+    font:600 14px/1 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    letter-spacing:.02em;transition:background .15s ease;
+  }
+  .donate-btn:hover{background:#74301f}
+  .donate-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .donate-demo{
+    margin:14px 0 0;
+    font:400 12.5px/1.55 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;
+    color:var(--muted);
+  }
+  .donate-msg{
+    margin:16px 0 0;padding:14px 16px;border-radius:6px;
+    background:var(--wash);border-left:3px solid var(--accent);
+    font-size:.95rem;line-height:1.55;
+  }
+
+  @media (max-width:600px){
+    body{font-size:17.5px}
+    .wrap{padding:0 20px 72px}
+    header.lede{padding-top:40px}
+    .facts,.facts.three{grid-template-columns:1fr}
+    section{margin-top:42px}
+    ol.replies li{padding-left:38px}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    html{scroll-behavior:smooth}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <span>Brief</span>
+    <span>Appearance &amp; language</span>
+  </div>
+
+  <header class="lede">
+    <p class="kicker">A short brief</p>
+    <h1>When the Joke Is About Your Nose</h1>
+    <p class="dek">Why a single remark about the middle of your face can outlast the room it was said in, and what the research actually shows.</p>
+    <p class="byline">Sources and figures reviewed 8 December 2026</p>
+  </header>
+
+  <figure>
+    <img src="photo.jpg" width="1600" height="900" alt="Portrait of a young woman in a white headscarf, facing the camera.">
+    <figcaption>The nose sits at the centre of the face, and it is the first thing the eye lands on. That is exactly why it became the easiest thing to mock.</figcaption>
+  </figure>
+
+  <section>
+    <h2>Why the nose, specifically</h2>
+    <p>The nose is the largest protruding feature of the face, so any difference in its size or shape reads more strongly than almost anything else. Caricature has leaned on it for the same reason for centuries: it is the one feature you can draw with a single line.</p>
+    <p>There is a social reason too. A nose joke is cheap. It needs no setup, no description and no thought. One word and the room laughs, and that is what makes it repeat.</p>
+  </section>
+
+  <section>
+    <h2>It is not a passing joke</h2>
+    <p>The common assumption is that a comment about appearance is a small thing, and that anyone bothered by it is being oversensitive. Research points the other way. Comments about appearance, and about the face in particular, are linked to lower satisfaction with how you look and to higher anxiety and depression, and they stay with people for years after the teasing itself stops.</p>
+
+    <div class="facts">
+      <div class="fact">
+        <span class="label">How common</span>
+        <span class="value">In studies reviewed in 2019, around three in four university students reported receiving comments about their appearance.</span>
+      </div>
+      <div class="fact">
+        <span class="label">Most frequent target</span>
+        <span class="value">Weight comes first, then facial features, with the nose among them.</span>
+      </div>
+    </div>
+
+    <h3>Who the comments come from</h3>
+    <div class="facts three">
+      <div class="fact"><span class="label">Peers</span><span class="value">Up to 60%</span></div>
+      <div class="fact"><span class="label">Siblings</span><span class="value">Up to 36%</span></div>
+      <div class="fact"><span class="label">Parents</span><span class="value">Up to 19%</span></div>
+    </div>
+
+    <div class="callout">
+      <span class="title">Read the numbers this way</span>
+      <p>These figures come from studies of different groups, not from a census of everyone. They make one point: this is not a rare, individual case, and being bothered by it is not an overreaction.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>What happens to the person hearing it</h2>
+    <ul class="plain">
+      <li>You start avoiding photographs, mirrors, and gatherings with a lot of people in them.</li>
+      <li>The joke keeps running after the day is over, and you begin to assume everyone sees you the way the joke described you.</li>
+      <li>Sometimes it ends in considering surgery, not because you want it, but because you want the comments to stop.</li>
+    </ul>
+    <p>In one study of <strong>449</strong> people seeking elective cosmetic surgery, fewer than half reported having been teased or commented on about their appearance, and those comments were among the reasons they had thought about surgery for years.</p>
+  </section>
+
+  <section>
+    <h2>If someone is teasing you</h2>
+    <ol class="replies">
+      <li><strong>Name it.</strong> "That comment bothers me" is a complete sentence. It needs no explanation and no justification.</li>
+      <li><strong>Do not argue about the shape of your nose.</strong> No answer convinces someone who has decided to mock, and arguing gives the joke a longer life.</li>
+      <li><strong>Say it in front of someone.</strong> Teasing survives on group laughter. The moment a second person does not laugh, it weakens.</li>
+      <li><strong>Remove yourself.</strong> If this person will not stop, you do not have to stay in the same room.</li>
+      <li><strong>Tell someone you respect.</strong> It does not have to count as a "big problem" to be worth saying out loud.</li>
+      <li><strong>If you ever consider surgery, make it your decision</strong>, not a reaction to someone else.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>If you are the one making the joke</h2>
+    <p>"I'm only joking" is not a defence. A joke is a joke when both people are laughing, not when one laughs and the other endures it.</p>
+    <p>If someone tells you the comment bothers them, do not answer "you're too sensitive". That is not an opinion you get to overrule. It is their experience, and they know it better than you do.</p>
+    <p>The simplest rule: do not comment on something a person cannot change. And if you would not say it to someone you love, do not say it to anyone else.</p>
+  </section>
+
+  <section>
+    <h2>If this is weighing on you</h2>
+    <div class="callout">
+      <span class="title">You do not have to wait until it is "serious"</span>
+      <p>If comments are affecting your sleep, your mood, or your willingness to go out, that is reason enough to talk to someone you trust. This page is not a diagnosis and not medical advice.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Support</h2>
+    <div class="donate">
+      <div class="donate-top">
+        <div>
+          <span class="donate-label">A gift for</span>
+          <span class="donate-name">Zeina Ayman</span>
+        </div>
+        <button type="button" class="donate-btn" id="donateBtn" aria-describedby="donateDemo">Donate</button>
+      </div>
+      <p class="donate-demo" id="donateDemo">Demo button. Nothing is charged: it opens a placeholder message, there is no payment page, no account behind it, and no money is collected.</p>
+      <p class="donate-msg" id="donateMsg" hidden>This is a placeholder. No payment is taken, no card or account is asked for, and nothing is sent to anyone. It is here to show what a donation button would look like.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6435521/" target="_blank" rel="noopener">Appearance teasing and mental health, a review in Frontiers in Psychology (2019)</a>
+        <span class="domain">pmc.ncbi.nlm.nih.gov</span>
+      </li>
+      <li>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/20655287/" target="_blank" rel="noopener">A research review of appearance comments and body dissatisfaction</a>
+        <span class="domain">pubmed.ncbi.nlm.nih.gov</span>
+      </li>
+      <li>
+        <a href="https://research.monash.edu/en/publications/the-experience-of-teasing-in-elective-cosmetic-surgery-patients/" target="_blank" rel="noopener">The experience of teasing in elective cosmetic surgery patients, Monash University</a>
+        <span class="domain">research.monash.edu</span>
+      </li>
+      <li>
+        <a href="https://doi.org/10.1016/j.bodyim.2016.01.003" target="_blank" rel="noopener">A longitudinal study in Body Image (2016) on comments and body esteem</a>
+        <span class="domain">doi.org</span>
+      </li>
+      <li>
+        <a href="https://www.psychologytoday.com/us/blog/evolution-the-self/201703/nose-away-beautiful" target="_blank" rel="noopener">Nose away, beautiful, Psychology Today</a>
+        <span class="domain">psychologytoday.com</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>These sources cover the figures and conclusions above. All links open in a new tab.</p>
+    <p>Sources and figures reviewed 8 December 2026.</p>
+  </footer>
+
+</div>
+<script>
+  (function () {
+    var btn = document.getElementById('donateBtn');
+    var msg = document.getElementById('donateMsg');
+    if (!btn || !msg) return;
+    btn.addEventListener('click', function () {
+      msg.hidden = false;
+      btn.textContent = 'Demo only';
+      btn.setAttribute('aria-disabled', 'true');
+      msg.scrollIntoView({ block: 'nearest' });
+    });
+  })();
+</script>
+</body>
+</html>
